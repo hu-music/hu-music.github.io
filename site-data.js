@@ -11,7 +11,7 @@ window.HOMEPAGE_DATA = {
   email: "zhejing123.hu@polyu.edu.hk",
   github: "",
   scholar: "",
-  notice: "I am looking for Research Assistants and am open to academic collaboration and research discussions.",
+  notice: "",
   contactText: "Please feel free to contact me by email for research collaboration, paper discussion, or project opportunities.",
   bioHtml: [
     "I am a Research Assistant Professor in the Department of Computing, PolyU. My current research interests are <strong>Generative AI</strong>, <strong>Computer Music</strong>, <strong>Computational Creativity</strong>, and <strong>Affective Computing</strong>. Meanwhile, I am also interested in AI-powered interactive music creation, symbolic music composition, therapeutic music generation, and creativity support with large language models.",
